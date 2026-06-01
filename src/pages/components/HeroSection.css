@@ -1,0 +1,373 @@
+  .hero {
+    position: relative;
+    z-index: 2;
+    &::after{
+        z-index: -1;
+        position: absolute;
+        content: "";
+        display: inline-block;
+        right: 0px;
+        top: -100px;
+        width: 789.52px;
+        height: 827px;
+        background-image: url("../../../public/images/hero__tb-laptop\ \(2\).png");
+        background-repeat: no-repeat;
+        background-size: contain;
+    }
+    &::before{
+        z-index: -1;
+        position: absolute;
+        content: "";
+        display: inline-block;
+        right: 0;
+        top: 0;
+        width: 416.5px;
+        height: 431px;
+        background-image: url("../../../public/images/hero__right-tb-image.png");
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+}
+.hero__title {
+    font-family: 'Poppins';
+}
+.hero__span-title { 
+    font-family: 'Poppins';
+}
+.hero__text {
+}
+.hero__button {
+  background: linear-gradient(90deg, #ee8702, #ee8702, #ee8702, #ffffff);
+  background-size: 180% 180%;
+  animation: gradient-animation 8s ease infinite;
+  font-family: "Poppins";
+  border: 2px solid #fb8e02;
+}
+@keyframes gradient-animation {
+  0% {
+    background-position: 0% 100%;
+  }
+
+  50% {
+    background-position: 100% 50%;
+  }
+
+  100% {
+    background-position: 0% 100%;
+  }
+}
+
+@media(max-width:1330px){
+  .hero {
+    position: relative;
+    z-index: 2;
+    &::after{
+        z-index: -1;
+        position: absolute;
+        content: "";
+        display: inline-block;
+        right: 0px;
+        top: 0px;
+        width: 589.52px;
+        height: 627px;
+        background-image: url("../../../public/images/hero__tb-laptop\ \(2\).png");
+        background-repeat: no-repeat;
+        background-size: contain;
+    }
+    &::before{
+        z-index: -1;
+        position: absolute;
+        content: "";
+        display: inline-block;
+        right: 0;
+        top: 0;
+        width: 416.5px;
+        height: 431px;
+        background-image: url("../../../public/images/hero__right-tb-image.png");
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+}
+.hero__title {
+    font-family: 'Poppins';
+}
+.hero__span-title { 
+    font-family: 'Poppins';
+}
+.hero__text {
+}
+.hero__button {
+  background: linear-gradient(90deg, #ee8702, #ee8702, #ee8702, #ffffff);
+  background-size: 180% 180%;
+  animation: gradient-animation 8s ease infinite;
+  font-family: "Poppins";
+  border: 2px solid #fb8e02;
+}
+@keyframes gradient-animation {
+  0% {
+    background-position: 0% 100%;
+  }
+
+  50% {
+    background-position: 100% 50%;
+  }
+
+  100% {
+    background-position: 0% 100%;
+  }
+}
+}
+
+@media(max-width:1024px) {
+    .hero {
+    position: relative;
+    z-index: 2;
+    &::after{
+        z-index: -1;
+        position: absolute;
+        content: "";
+        display: inline-block;
+        right: 0px;
+        top: 100px;
+        width: 489.52px;
+        height: 527px;
+        background-image: url("../../../public/images/hero__tb-laptop\ \(2\).png");
+        background-repeat: no-repeat;
+        background-size: contain;
+    }
+    &::before{
+        z-index: -1;
+        position: absolute;
+        content: "";
+        display: inline-block;
+        right: 0;
+        top: 0;
+        width: 416.5px;
+        height: 431px;
+        background-image: url("../../../public/images/hero__right-tb-image.png");
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+}
+.hero__title {
+    font-family: 'Poppins';
+}
+.hero__span-title { 
+    font-family: 'Poppins';
+}
+.hero__text {
+}
+.hero__button {
+  background: linear-gradient(90deg, #ee8702, #ee8702, #ee8702, #ffffff);
+  background-size: 180% 180%;
+  animation: gradient-animation 8s ease infinite;
+  font-family: "Poppins";
+  border: 2px solid #fb8e02;
+}
+@keyframes gradient-animation {
+  0% {
+    background-position: 0% 100%;
+  }
+
+  50% {
+    background-position: 100% 50%;
+  }
+
+  100% {
+    background-position: 0% 100%;
+  }
+}
+}
+
+@media(max-width:1023px) {
+    .hero {
+    position: relative;
+    z-index: 2;
+    &::after{
+        z-index: -1;
+        position: absolute;
+        content: "";
+        display: inline-block;
+        right: 0px;
+        top: 100px;
+        width: 489.52px;
+        height: 527px;
+        background-image: url("../../../public/images/hero__tb-laptop\ \(2\).png");
+        background-repeat: no-repeat;
+        background-size: contain;
+    }
+    &::before{
+        z-index: -1;
+        position: absolute;
+        content: "";
+        display: inline-block;
+        right: 0;
+        top: 0;
+        width: 416.5px;
+        height: 431px;
+        background-image: url("../../../public/images/hero__right-tb-image.png");
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+}
+.hero__title {
+    font-family: 'Poppins';
+}
+.hero__span-title { 
+    font-family: 'Poppins';
+}
+.hero__text {
+}
+.hero__button {
+  background: linear-gradient(90deg, #ee8702, #ee8702, #ee8702, #ffffff);
+  background-size: 180% 180%;
+  animation: gradient-animation 8s ease infinite;
+  font-family: "Poppins";
+  border: 2px solid #fb8e02;
+}
+@keyframes gradient-animation {
+  0% {
+    background-position: 0% 100%;
+  }
+
+  50% {
+    background-position: 100% 50%;
+  }
+
+  100% {
+    background-position: 0% 100%;
+  }
+}
+}
+
+@media(max-width:820px) {
+    .hero {
+        width: 100%;
+         position: relative;
+    z-index: 2;
+       &::after{
+        z-index: -1;
+        position: absolute;
+        content: "";
+        display: none;
+        right: 0;
+        top: 0;
+        width: 343.52px;
+        height: 327px;
+        background-image: url("../../../public/images/hero__tb-laptop.png");
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+    &::before{
+        z-index: -1;
+        position: absolute;
+        content: "";
+        display: inline-block;
+        right: 0;
+        top: 0;
+        width: 316.5px;
+        height: 331px;
+        background-image: url("../../../public/images/hero__right-tb-image.png");
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+}
+.hero__container {
+}
+.hero__title {
+    font-family: 'Poppins';
+}
+.hero__span-title {
+    font-family: 'Poppins';
+}
+.hero__text {
+}
+.hero__button {
+  background: linear-gradient(90deg, #ee8702, #ee8702, #ee8702, #ffffff);
+  background-size: 180% 180%;
+  animation: gradient-animation 8s ease infinite;
+  font-family: "Poppins";
+  border: 2px solid #fb8e02;
+}
+@keyframes gradient-animation {
+  0% {
+    background-position: 0% 100%;
+  }
+
+  50% {
+    background-position: 100% 50%;
+  }
+
+  100% {
+    background-position: 0% 100%;
+  }
+}
+}
+
+@media(max-width:767px) {
+    .hero {
+        width: 100%;
+        background-image: url("../../../public/images/hero__mb-background.png");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+         position: relative;
+    z-index: 2;
+    &::after{
+        z-index: -1;
+        position: absolute;
+        content: "";
+        display: none;
+        right: 0;
+        top: 0;
+        width: 343.52px;
+        height: 327px;
+        background-image: url("../../../public/images/hero__tb-laptop.png");
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+    &::before{
+        z-index: -1;
+        position: absolute;
+        content: "";
+        display: none;
+        right: 0;
+        top: 0;
+        width: 416.5px;
+        height: 431px;
+        background-image: url("../../../public/images/hero__right-tb-image.png");
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+}
+.hero__container {
+}
+.hero__title {
+    font-family: 'Poppins';
+}
+.hero__span-title {
+    font-family: 'Poppins';
+}
+.hero__text {
+}
+.hero__button {
+  background: linear-gradient(90deg, #ee8702, #ee8702, #ee8702, #ffffff);
+  background-size: 180% 180%;
+  animation: gradient-animation 8s ease infinite;
+  font-family: "Poppins";
+  border: 2px solid #fb8e02;
+}
+@keyframes gradient-animation {
+  0% {
+    background-position: 0% 100%;
+  }
+
+  50% {
+    background-position: 100% 50%;
+  }
+
+  100% {
+    background-position: 0% 100%;
+  }
+}
+}

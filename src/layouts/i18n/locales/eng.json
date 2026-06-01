@@ -1,0 +1,22 @@
+{
+    "header": {
+        "nav":{
+            "home": "Home",
+            "recipes": "Recipes",
+            "courses": "Our courses",
+            "chefs": "Chefs",
+            "history": "Our history",
+            "members": "Honorary members",
+            "leaders": "Our leaders",
+            "address": "Our address"
+        },
+         "header-button": "Go website"
+    }, "hero":{
+        "hero-title": "Uzbek",
+        "hero-title2": "Cuisine - Feel ",
+        "hero-title3": "Our Country in",
+        "hero-title4": "Every Taste",
+        "hero-text": "If you are interested in culinary arts and are ready to try yourself as a chef, our courses are for you! Learn to prepare traditional and modern dishes from the most qualified teachers in Uzbekistan.",
+        "hero-button": "Go to the site"
+    }
+}

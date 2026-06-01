@@ -1,0 +1,163 @@
+.courses {
+    position: relative;
+    z-index: 2;
+    &::after {
+        z-index: -1;
+        position: absolute;
+        content: "";
+        display: none;
+        top: 380px;
+        left: 0;
+        width: 47px;
+        height: 55px;
+        background-image: url("/public/icons/bulgori.svg");
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+        &::before {
+        z-index: -1;
+        position: absolute;
+        content: "";
+        display: none;
+        top: 460px;
+        right: 20px;
+        width: 85px;
+        height: 67px;
+        background-image: url("/public/icons/qalampir.svg");
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+}
+.courses__box {
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+}
+.courses__title {
+    font-family: 'Poppins'
+}
+.courses__text {
+     font-family: 'Inter'
+}
+.courses__left-mini-box:hover {
+  transform: scale(1.02);
+  transition: 450ms ease all;
+  box-shadow: rgba(255, 145, 2, 0.852) 0px 5px 15px;
+}
+
+.courses__left-mini-boxes {
+}
+.courses__titles {
+    font-family: 'Inter'
+}
+.courses__texts {
+    font-family: 'Poppins'
+}
+
+
+@media(max-width:1024px){
+.courses {
+    position: relative;
+    z-index: 2;
+    &::after {
+        z-index: -1;
+        position: absolute;
+        content: "";
+        display: none;
+        top: 380px;
+        left: 0;
+        width: 47px;
+        height: 55px;
+        background-image: url("/public/icons/bulgori.svg");
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+        &::before {
+        z-index: -1;
+        position: absolute;
+        content: "";
+        display: none;
+        top: 460px;
+        right: 20px;
+        width: 85px;
+        height: 67px;
+        background-image: url("/public/icons/qalampir.svg");
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+}
+.courses__box {
+    box-shadow: none;
+}
+.courses__title {
+    font-family: 'Poppins'
+}
+.courses__text {
+     font-family: 'Inter'
+}
+.courses__left-mini-box {
+   box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    transition: 450ms ease all;
+    &:hover {
+        transform: none;
+        transition: none;
+         box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+}
+.courses__left-mini-boxes {
+}
+.courses__titles {
+    font-family: 'Inter'
+}
+.courses__texts {
+    font-family: 'Poppins'
+}
+}
+}
+
+@media(max-width:767px){
+.courses {
+    position: relative;
+    z-index: 2;
+    &::after {
+        z-index: -1;
+        position: absolute;
+        content: "";
+        display: inline-block;
+        top: 380px;
+        left: 0;
+        width: 47px;
+        height: 55px;
+        background-image: url("/public/icons/bulgori.svg");
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+        &::before {
+        z-index: -1;
+        position: absolute;
+        content: "";
+        display: inline-block;
+        top: 460px;
+        right: 20px;
+        width: 85px;
+        height: 67px;
+        background-image: url("/public/icons/qalampir.svg");
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+}
+.courses__title {
+    font-family: 'Poppins'
+}
+.courses__text {
+     font-family: 'Inter'
+}
+.courses__left-mini-box {
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+}
+.courses__left-mini-boxes {
+}
+.courses__titles {
+    font-family: 'Inter'
+}
+.courses__texts {
+    font-family: 'Poppins'
+}
+}

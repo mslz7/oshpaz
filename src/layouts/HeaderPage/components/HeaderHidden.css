@@ -1,0 +1,59 @@
+@media(max-width: 1024px) {
+    .headerHidden {
+    width: 100%;
+    background-image: url("../../../../public/images/menu__tb-backgraund.svg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+.headerHidden__top-box {
+}
+.header__logo-link {
+}
+.header__logo-image {
+}
+.headerHidden__close-button {
+}
+.headerHidden__close-button-icon {
+}
+.headerHidden__list {
+}
+.headerHidden__lists {
+}
+.headerHidden__links {
+     font-family: 'Poppins';
+}
+.headerHidden__tel-link {
+     font-family: 'Poppins';
+}
+}
+
+
+@media(max-width: 767px) {
+.headerHidden {
+    width: 100%;
+    background-image: url("../../../../public/icons/menu__mb-backgraund.svg");
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.headerHidden__top-box {
+}
+.header__logo-link {
+}
+.header__logo-image {
+}
+.headerHidden__close-button {
+}
+.headerHidden__close-button-icon {
+}
+.headerHidden__list {
+}
+.headerHidden__lists {
+}
+.headerHidden__links {
+     font-family: 'Poppins';
+}
+.headerHidden__tel-link {
+     font-family: 'Poppins';
+}
+}

@@ -1,0 +1,152 @@
+  .carousel {
+}
+.carousel__container {
+}
+.carousel__title {
+    font-family: 'Poppins';
+}
+.carousel__title-span {
+    font-family: 'Poppins';
+}
+.carousel__text {
+  font-family: 'Inter';
+}
+.carousel__main-swiper {
+}
+.mySwiper {
+}
+.carousel__cards {
+    border-radius: 15px;
+}
+.carousel__swiper-image {
+    border-radius: 15px;
+}
+.carousel__swiper-texts-box {
+}
+.carousel__swiper-title {
+  font-family: 'Inter';
+}
+.carousel__swiper-hr {
+}
+.carousel__swiper-text {
+  font-family: 'Inter';
+}
+.swiper-slide {
+    margin: 20px 0;
+    box-shadow: 
+    rgba(50, 50, 93, 0.25) 0px 6px 12px -2,
+    rgba(0, 0, 0, 0.3) 0px 3px 7px -3px;
+    width: 100%;
+    max-width: 296px;
+    height: 430px;
+    border-radius: 15px;
+}
+.swiper-slide-active .carousel__swiper-texts-box{
+    transition: all 400ms ease;
+    opacity: 1;
+    background-color: white;
+    border-radius: 0px 0px 15px 15px;
+}
+
+@media(max-width:1024px){
+    .carousel {
+}
+.carousel__container {
+}
+.carousel__title {
+    font-family: 'Poppins';
+}
+.carousel__title-span {
+    font-family: 'Poppins';
+}
+.carousel__text {
+  font-family: 'Inter';
+}
+.carousel__main-swiper {
+}
+.mySwiper {
+}
+.carousel__cards {
+    border-radius: 15px;
+}
+.carousel__swiper-image {
+    border-radius: 15px;
+}
+.carousel__swiper-texts-box {
+}
+.carousel__swiper-title {
+  font-family: 'Inter';
+}
+.carousel__swiper-hr {
+}
+.carousel__swiper-text {
+  font-family: 'Inter';
+}
+.swiper-slide {
+    margin: 20px 0;
+    box-shadow: 
+    rgba(50, 50, 93, 0.25) 0px 6px 12px -2,
+    rgba(0, 0, 0, 0.3) 0px 3px 7px -3px;
+    width: 100%;
+    max-width: 222px;
+    height: 330px;
+    border-radius: 15px;
+}
+.swiper-slide-active .carousel__swiper-texts-box{
+    transition: all 400ms ease;
+    opacity: 1;
+    background-color: white;
+    border-radius: 0px 0px 15px 15px;
+}
+}
+@media(max-width:767px){
+    .carousel {
+}
+.carousel__container {
+}
+.carousel__title {
+    font-family: 'Poppins';
+}
+.carousel__title-span {
+    font-family: 'Poppins';
+}
+.carousel__text {
+  font-family: 'Inter';
+}
+.carousel__main-swiper {
+}
+.mySwiper {
+}
+.carousel__cards {
+    border-radius: 15px;
+}
+.carousel__swiper-image {
+    border-radius: 15px;
+}
+.carousel__swiper-texts-box {
+}
+.carousel__swiper-title {
+  font-family: 'Inter';
+}
+.carousel__swiper-hr {
+}
+.carousel__swiper-text {
+  font-family: 'Inter';
+}
+.swiper-slide {
+    margin: 20px 0;
+    box-shadow: 
+    rgba(50, 50, 93, 0.25) 0px 6px 12px -2,
+    rgba(0, 0, 0, 0.3) 0px 3px 7px -3px;
+    width: 100%;
+    max-width: 222px;
+    height: 330px;
+    border-radius: 15px;
+}
+.swiper-slide-active .carousel__swiper-texts-box{
+    transition: all 400ms ease;
+    opacity: 1;
+    background-color: white;
+    border-radius: 0px 0px 15px 15px;
+}
+}

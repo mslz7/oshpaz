@@ -1,0 +1,22 @@
+{
+    "header": {
+        "nav":{
+            "home": "Bosh sahifa",
+            "recipes": "Retseptlar",
+            "courses": "Kurslarimiz",
+            "chefs": "Oshpazlar",
+            "history": "Tariximiz",
+            "members": "Faxriy-a'zolar",
+            "leaders": "Rahbarlarimiz",
+            "address": "Manzilimiz"
+        },
+         "header-button": "Saytga o'tish"
+    }, "hero":{
+        "hero-title": "O'zbekiston",
+        "hero-title2": "Taomlarini – Har bir ",
+        "hero-title3": "Ta'mda Yurtimizni His",
+        "hero-title4": "Qiling",
+        "hero-text": "Agar oshpazlik san'ati sizni qiziqtirsa va o'zingizni oshpaz sifatida sinab ko'rishga tayyor bo'lsangiz, bizning kurslarimiz siz uchun! O'zbekistondagi eng malakali ustozlardan ta'lim olib, an'anaviy va zamonaviy taomlar tayyorlashni o'rganing.",
+        "hero-button": "Saytga o'tish"
+    }
+}
